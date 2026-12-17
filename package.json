@@ -1,1 +1,1 @@
-{"name":"dragon-grand-wars-server","private":true,"main":"servidor (1).js","scripts":{"start":"node \"servidor (1).js\""},"engines":{"node":">=18"}}
+{"name":"dragon-grand-wars-server","private":true,"main":"server (1).js","scripts":{"start":"node \"server (1).js\""},"engines":{"node":">=18"}}
