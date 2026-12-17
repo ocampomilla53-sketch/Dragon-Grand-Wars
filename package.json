@@ -1,0 +1,1 @@
+{"description":"Backend online real de Dragon Grand Wars (cuentas, chat, clanes, matchmaking, leaderboard). Sin dependencias.","engines":{"node":">=18"},"main":"server.js","name":"dragon-grand-wars-server","private":true,"scripts":{"start":"node server.js","test":"node test/integration.js"},"version":"2.7.0"}
